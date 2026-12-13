@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://drm361k3dv3gy"]
+
+[ext_resource type="Script" uid="uid://cs1qry2vgvy17" path="res://scripts/Main.cs" id="1_0bbpv"]
+[ext_resource type="Script" uid="uid://dnq0j03ou7vfv" path="res://scripts/CameraRig.cs" id="2_rarhs"]
+[ext_resource type="Script" uid="uid://ba8sncc3q6ia1" path="res://scripts/IntersectionBuilder.cs" id="3_vcsgt"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_0bbpv"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_bottom_color = Color(0.23, 0.23, 0.23, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_rarhs"]
+sky_material = SubResource("ProceduralSkyMaterial_0bbpv")
+
+[sub_resource type="Environment" id="Environment_vcsgt"]
+background_mode = 2
+sky = SubResource("Sky_rarhs")
+glow_enabled = true
+
+[node name="Main" type="Node3D" unique_id=399924935]
+script = ExtResource("1_0bbpv")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1426762077]
+transform = Transform3D(-0.72204065, -0.5488999, 0.42114896, -0.24223597, 0.770768, 0.5892694, -0.648058, 0.32345897, -0.68948907, 0, 0, 0)
+shadow_enabled = true
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=550384115]
+environment = SubResource("Environment_vcsgt")
+
+[node name="CameraRig" type="Node3D" parent="." unique_id=1455896862]
+script = ExtResource("2_rarhs")
+
+[node name="Camera3D" type="Camera3D" parent="CameraRig" unique_id=78348127]
+
+[node name="Intersection" type="Node3D" parent="." unique_id=1491014743]
+script = ExtResource("3_vcsgt")
+
+[node name="Node" type="Node" parent="." unique_id=1855226834]
+
+[node name="Node" type="Node" parent="Node" unique_id=515143436]

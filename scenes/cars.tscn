@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://dne3eqh0niapf"]
+
+[ext_resource type="PackedScene" uid="uid://b5c1ce7f3n340" path="res://Models/SportBlack.glb" id="1_537f5"]
+[ext_resource type="PackedScene" uid="uid://cf571di6rt227" path="res://Models/SportRed.glb" id="1_eyisg"]
+[ext_resource type="PackedScene" uid="uid://cwplvabqd56bg" path="res://Models/SportBritishRacingGreen.glb" id="2_8a4hv"]
+[ext_resource type="PackedScene" uid="uid://c8brf1igdag6b" path="res://Models/SportWhite.glb" id="3_qcci0"]
+[ext_resource type="PackedScene" uid="uid://o7ji6y3kgxjn" path="res://Models/tungcar.glb" id="5_8a4hv"]
+
+[node name="cars" type="Node3D" unique_id=802229374]
+
+[node name="tungcar" parent="." unique_id=109266989 instance=ExtResource("5_8a4hv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 0)
+
+[node name="SportBlack" parent="." unique_id=1193745073 instance=ExtResource("1_537f5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 0)
+
+[node name="SportBritishRacingGreen" parent="." unique_id=1707533207 instance=ExtResource("2_8a4hv")]
+
+[node name="SportWhite" parent="." unique_id=1809163759 instance=ExtResource("3_qcci0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, 0)
+
+[node name="SportRed" parent="." unique_id=1365814797 instance=ExtResource("1_eyisg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, 0)
