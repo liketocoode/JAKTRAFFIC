@@ -33,12 +33,11 @@ Rather than relying solely on static information, the project presents traffic-r
 
 ```text
 JAKTRAFFIC/
-├── project.godot
+├── Models/
 ├── Scenes/
 ├── Scripts/
-├── Models/
-├── Textures/
-└── README.md
+├── README.md
+└── project.godot
 ```
 
 *Note: The directory structure may evolve as development progresses.*
